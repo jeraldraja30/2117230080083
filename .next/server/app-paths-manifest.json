@@ -1,0 +1,4 @@
+{
+  "/notifications/page": "app/notifications/page.js",
+  "/priority/page": "app/priority/page.js"
+}
